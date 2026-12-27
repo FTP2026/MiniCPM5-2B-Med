@@ -1,0 +1,6 @@
+*.safetensors
+*.safetensors.*
+__pycache__/
+.cache/
+.DS_Store
+.venv/
